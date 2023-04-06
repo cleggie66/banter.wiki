@@ -1,6 +1,6 @@
 # Database Schema
 
-![DB Diagram](<iframe width="560" height="315" src='https://dbdiagram.io/embed/63da99b0296d97641d7dbc0d'> </iframe>)
+<img width="709" alt="Screen Shot 2023-04-05 at 7 21 29 PM" src="https://user-images.githubusercontent.com/98922382/230256238-61bb6e9e-bb98-48c4-b5af-850ba2eb28ab.png">
 
 ## Users
 
