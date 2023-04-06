@@ -1,4 +1,6 @@
-# Database Schema![DB Diagram](https://dbdiagram.io/d/63da99b0296d97641d7dbc0d)
+# Database Schema
+
+![DB Diagram](https://dbdiagram.io/d/63da99b0296d97641d7dbc0d)
 
 ## Users
 
