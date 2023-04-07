@@ -12,7 +12,9 @@ PARTIAL FEATURE: Workspaces
 
 # Full Feature: Direct Messages
 
-### Within the app, the user should see a `Direct Messages` panel. Within this panel, the user should be able to:
+### For a Direct Message:
+
+Within the app, the user should see a `Direct Messages` panel. Within this panel, the user should be able to:
 
 ```bash
 CREATE new direct messages to send to other users. 
