@@ -2,7 +2,6 @@
 
 As a new user, I should be able to clearly see a “Sign Up” button which leads to either a separate sign up page or modal.
 
-
 On the sign up page:
 * Should contain styled fields for preferred username, email, display name, and password.
 * Successful signup should automatically log a user in and redirect to the homepage, where the user will see their workspace(s).
@@ -28,29 +27,29 @@ A signed in user should clearly see a Logout button which prompts a warning if t
 ***
 ## **Full Feature: Direct Messages**
 
-
-Within the app, the user should see a “Direct Messages” panel. Within this panel, the user should be able to:
-* CREATE new direct messages to send to other users. 
-* READ messages.
-* UPDATE one’s own messages, but not those of others.
-* DELETE one’s own messages, but not those of others.
+As a signed in user I should see a “Direct Messages” panel. Within this panel, I should be able to:
+* Create new direct messages to send to other users. 
+* Read my own and other users messages.
+* Edit my own messages, but not other users messages.
+* Delete my own messages, but not other users messages.
 ***
 ## **Full Feature: Group Direct Messages**
 
-The app should be able to maintain direct message functionality when there are multiple recipients of a message.
-* CREATE new direct messages to send to other users.
-* READ messages.
-* UPDATE one’s own messages, but not those of others.
-* DELETE one’s own messages, but not those of others.
+As a signed in user I should see all my group messages, within my group messages, I should be able to:
+* Create my own group message with multiple users.
+* Read messages from other users within my groups.
+* Edit my own messages, but not other users messages.
+* Delete my own messages, but not other users messages.
 ***
 ## **Partial Feature: Channels**
 
-The app should clearly display channels above a user’s direct messages. A user should be able to:
-* CREATE messages within a channel
-* READ the contents of a channel
+As a signed in user I should be able to see the channels that I am a member of, I should be able to:
+* Create a new channel with a selected group of users.
+* Read the messages within the channel and see a list of the users that it contains.
 ***
 ## **Partial Feature: Workspaces**
 
-The app should immediately prompt the user on the workspaces that they are currently in. A user should be able to:
-* READ the workspaces that they are currently in and be able to join them
-* CREATE a workspace that contains its own channels and members
+As a signed in user I should see the workspaces that I am a part of, I should be able to:
+* Create a new workspace.
+* Click a button that joins the workspaces that I am a part of.
+* Once within the workspace, I should be able to read all of the contents within (ie. Channels, channel messages, etc.).
