@@ -1,4 +1,4 @@
-# Banter Feature List [banter-logo]: ./public/banter-logo.png
+# Banter Feature List 
 
 FULL FEATURE: Direct messages
 
