@@ -1,6 +1,7 @@
 # Database Schema
 
-<img width="709" alt="Screen Shot 2023-04-05 at 7 21 29 PM" src="https://user-images.githubusercontent.com/98922382/230256238-61bb6e9e-bb98-48c4-b5af-850ba2eb28ab.png">
+<img width="881" alt="Screen Shot 2023-04-07 at 10 31 04 AM" src="https://user-images.githubusercontent.com/98922382/230651871-b33e5c1f-3f5d-486b-96d7-e9528e0042c1.png">
+
 
 ## Users
 
@@ -29,7 +30,7 @@
 | owner_id | Integer | Not null, foreign key (users)
 
 
-## User Channels (users and channels join table)
+## Channel Members (users and channels join table)
 
 | Column Name | Data Type | Constraints |
 | ---------------- | ---------------- | ---------------- |
@@ -44,22 +45,50 @@
 | ---------------- | ---------------- | ---------------- |
 | id   | Integer   | Primary key, not null, unique   |
 | message  | Varchar   | Not null   |
-sender_id| Integer     | Not null, foreign key (users) |
- recipient_id| Integer     | Not null, foreign key (users) |
+| sender_id| Integer     | Not null, foreign key (users) |
+| recipient_id| Integer     | Not null, foreign key (users) |
+| created_at | Varchar | Not null
 
-## Group Direct Messages
+
+
+## Group Messages (for both channels and group DMs)
 
 | Column Name | Data Type | Constraints |
 | ---------------- | ---------------- | ---------------- |
 | id   | Integer   | Primary key, not null, unique   |
 | message  | Varchar   | Not null   |
-sender_id| Integer     | Not null, foreign key (users) |
- created_at| Varchar     | Not null |
+| sender_id| Integer     | Not null, foreign key (users) |
+| group_id | Integer | Foreign key (groups) |
+| channel_id | Integer | Foreign key (channels)
+| created_at| Varchar     | Not null |
 
-## Group Direct Message Users (users and group direct message join table)
+## Group Members (Join table for members and groups)
 
 | Column Name | Data Type | Constraints |
 | ---------------- | ---------------- | ---------------- |
 | id   | Integer   | Primary key, not null, unique   |
-| group_id   | Integer   | Not null, foreign key (group direct message)   |
-  user_id| Integer     | Not null, foreign key (users) |
+| group_id   | Integer   | Not null, foreign key (groups)   |
+| user_id| Integer     | Not null, foreign key (users) |
+
+## Groups
+
+| Column Name | Data Type | Constraints |
+| ---------------- | ---------------- | ---------------- |
+| id   | Integer   | Primary key, not null, unique   |
+
+## Workspaces
+
+| Column Name | Data Type | Constraints |
+| ---------------- | ---------------- | ---------------- |
+| id   | Integer   | Primary key, not null, unique   |
+| name   | Varchar   | Not null  |
+| member_count | Integer     | Not null |
+| icon | Varchar | |
+
+## Workspace Users (Join table between workspaces and users)
+
+| Column Name | Data Type | Constraints |
+| ---------------- | ---------------- | ---------------- |
+| id   | Integer   | Primary key, not null, unique   |
+| user_id   | Integer   | Not null, foreign key (users)   |
+| workspace_id | Integer     | Not null, foreign key (workspaces) |
