@@ -1,4 +1,4 @@
-# Banter Feature List 
+# Banter Feature List ![](/Users/steven/zz/6-mod/20-week/banter/public/banter-icon.png)
 
 FULL FEATURE: Direct messages
 
