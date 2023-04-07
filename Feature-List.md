@@ -1,18 +1,18 @@
-# Banter Feature List 📃
+# Banter Feature List    📋
 
 
 
-FULL FEATURE: Direct messages
+FULL FEATURE: Direct messages    ✅
 
-FULL FEATURE: Channel/group messages
+FULL FEATURE: Channel/group messages    ✅
 
-PARTIAL FEATURE: Channels
+PARTIAL FEATURE: Channels    ✅
 
-PARTIAL FEATURE: Workspaces
+PARTIAL FEATURE: Workspaces    ✅
 
 
 
-# Full Feature: Direct Messages
+# Full Feature: Direct Messages  💬
 
 ### For a Direct Message:
 
@@ -32,7 +32,7 @@ DELETE one’s own messages, but not those of others.
 ```
 
 
-# Full Feature: Group Direct Messages
+# Full Feature: Group Direct Messages  💬 💬
 
 ### For a Group Direct Message:
 
@@ -51,7 +51,7 @@ UPDATE one’s own messages, but not those of others.
 DELETE one’s own messages, but not those of others.
 ```
 
-# Partial Feature: Channels
+# Partial Feature: Channels 
 
 ### For a Channel:
 
