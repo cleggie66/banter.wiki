@@ -2,13 +2,13 @@
 
 
 
-FULL FEATURE: Direct messages    ✅
+✅ FULL FEATURE: Direct messages    
 
-FULL FEATURE: Channel/group messages    ✅
+✅ FULL FEATURE: Channel/group messages    
 
-PARTIAL FEATURE: Channels    ✅
+☑️ PARTIAL FEATURE: Channels    
 
-PARTIAL FEATURE: Workspaces    ✅
+☑️ PARTIAL FEATURE: Workspaces    
 
 
 
