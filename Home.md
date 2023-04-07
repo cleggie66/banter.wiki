@@ -1,6 +1,7 @@
 # Database Schema
 
-<img width="881" alt="Screen Shot 2023-04-07 at 10 31 04 AM" src="https://user-images.githubusercontent.com/98922382/230651871-b33e5c1f-3f5d-486b-96d7-e9528e0042c1.png">
+
+<img width="625" alt="Screen Shot 2023-04-07 at 2 08 01 PM" src="https://user-images.githubusercontent.com/98922382/230679180-f4ec9ffb-2370-46cf-a766-7d1dbd8f0f2f.png">
 
 
 ## Users
@@ -28,6 +29,7 @@
 | channel_name   | Varchar   | Not null   |
   description| Varchar     | Varchar |
 | owner_id | Integer | Not null, foreign key (users)
+| workspace_id | Integer | Not null, foreign key (workspaces)
 
 
 ## Channel Members (users and channels join table)
