@@ -21,12 +21,12 @@ On the login page:
 * Upon successful login, the user should no longer see the “Login” button.
 * There should be an option on the form to continue as a Demo User.
 ***
-**Logout**
+## **Logout**
 
 A signed in user should clearly see a Logout button which prompts a warning if the user really wants to logout.
 * The button should not be visible to non-logged-in users.
 ***
-**Full Feature: Direct Messages**
+## **Full Feature: Direct Messages**
 
 
 Within the app, the user should see a “Direct Messages” panel. Within this panel, the user should be able to:
