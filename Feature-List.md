@@ -32,7 +32,7 @@ DELETE one’s own messages, but not those of others.
 ```
 
 
-# Full Feature: Group Direct Messages  💬 💬
+# Full Feature: Group Direct Messages  🗨️ 🗨️
 
 ### For a Group Direct Message:
 
@@ -51,7 +51,7 @@ UPDATE one’s own messages, but not those of others.
 DELETE one’s own messages, but not those of others.
 ```
 
-# Partial Feature: Channels 
+# Partial Feature: Channels  📺
 
 ### For a Channel:
 
@@ -64,9 +64,9 @@ CREATE messages within a channel
 READ the contents of a channel
 ```
 
-# Partial Feature: Workspaces
+# Partial Feature: Workspaces  💻
 
-### For a Workspace:
+### For a Workspace:   
 
 The app should immediately prompt the user on the workspaces that they are currently in. A user should be able to:
 
