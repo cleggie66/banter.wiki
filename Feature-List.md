@@ -80,4 +80,8 @@ READ the workspaces that they are currently in and be able to join them
 
 
 
+Future Additions:
+-User Status
+-User Location -- to then supply correct timezone
+-Reactions
 
