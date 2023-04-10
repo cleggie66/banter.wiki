@@ -26,7 +26,6 @@
 | ---------------- | ---------------- | ---------------- |
 | id   | Integer   | Primary key, not null, unique   |
 | name   | Varchar   | Not null   |
-  description| Varchar     | Varchar |
 | workspace_id | Integer | Not null, foreign key (workspaces)
 | is_channel | Boolean | Not null
 
@@ -40,53 +39,26 @@
   channel_id| Integer     | Not null, foreign key (channels) |
 
 
-## Direct Messages
+## Messages
 
 | Column Name | Data Type | Constraints |
 | ---------------- | ---------------- | ---------------- |
 | id   | Integer   | Primary key, not null, unique   |
-| message  | Varchar   | Not null   |
-| sender_id| Integer     | Not null, foreign key (users) |
-| recipient_id| Integer     | Not null, foreign key (users) |
-| created_at | Varchar | Not null
-
-
-
-## Group Messages (for both channels and group DMs)
-
-| Column Name | Data Type | Constraints |
-| ---------------- | ---------------- | ---------------- |
-| id   | Integer   | Primary key, not null, unique   |
-| message  | Varchar   | Not null   |
-| sender_id| Integer     | Not null, foreign key (users) |
-| group_id | Integer | Foreign key (groups) |
-| channel_id | Integer | Foreign key (channels)
-| created_at| Varchar     | Not null |
-
-## Group Members (Join table for members and groups)
-
-| Column Name | Data Type | Constraints |
-| ---------------- | ---------------- | ---------------- |
-| id   | Integer   | Primary key, not null, unique   |
-| group_id   | Integer   | Not null, foreign key (groups)   |
+| content  | Text   | Not null   |
 | user_id| Integer     | Not null, foreign key (users) |
+| channel_id | Integer     | Not null, foreign key (channels) |
 
-## Groups
-
-| Column Name | Data Type | Constraints |
-| ---------------- | ---------------- | ---------------- |
-| id   | Integer   | Primary key, not null, unique   |
 
 ## Workspaces
 
 | Column Name | Data Type | Constraints |
 | ---------------- | ---------------- | ---------------- |
 | id   | Integer   | Primary key, not null, unique   |
+| owner_id | Integer     | Not null, foreign key (users) |
 | name   | Varchar   | Not null  |
-| member_count | Integer     | Not null |
 | icon | Varchar | |
 
-## Workspace Users (Join table between workspaces and users)
+## Workspace Members (Join table between workspaces and users)
 
 | Column Name | Data Type | Constraints |
 | ---------------- | ---------------- | ---------------- |
