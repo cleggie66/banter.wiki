@@ -1,7 +1,8 @@
 # Database Schema
 
 
-<img width="625" alt="Screen Shot 2023-04-07 at 2 08 01 PM" src="https://user-images.githubusercontent.com/98922382/230679180-f4ec9ffb-2370-46cf-a766-7d1dbd8f0f2f.png">
+![db](https://user-images.githubusercontent.com/117665526/230937986-a27eefe1-f4a9-4488-a542-22c55fedb8b4.png)
+
 
 
 ## Users
