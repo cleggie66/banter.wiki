@@ -11,15 +11,13 @@
 | ---------------- | ---------------- | ---------------- |
 | id   | Integer   | Primary key, not null, unique   |
 | username   | Integer   | Not null, unique   |
-| password   | Varchar   | Not null  |
+| hasedPassword   | Varchar   | Not null  |
 | email      | Varchar | Not null
 | first_name | Varchar | Not null
 | last_name  | Varchar | Not null
 | profile_picture | Varchar |
-| status | Varchar |
 | title | Varchar
 | about_me | Varchar
-| time | Varchar
 
 
 ## Channels
@@ -27,10 +25,10 @@
 | Column Name | Data Type | Constraints |
 | ---------------- | ---------------- | ---------------- |
 | id   | Integer   | Primary key, not null, unique   |
-| channel_name   | Varchar   | Not null   |
+| name   | Varchar   | Not null   |
   description| Varchar     | Varchar |
-| owner_id | Integer | Not null, foreign key (users)
 | workspace_id | Integer | Not null, foreign key (workspaces)
+| is_channel | Boolean | Not null
 
 
 ## Channel Members (users and channels join table)
