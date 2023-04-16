@@ -2,21 +2,21 @@
 
 
 
-✅ FULL FEATURE: Direct messages    
+✅ FULL FEATURE: Messages
 
-✅ FULL FEATURE: Channel/group messages    
-
-☑️ PARTIAL FEATURE: Channels    
+✅ FULL FEATURE: Channels    
 
 ☑️ PARTIAL FEATURE: Workspaces    
 
+☑️ PARTIAL FEATURE: Users    
 
 
-# Full Feature: Direct Messages  💬
 
-### For a Direct Message:
+# Full Feature: Messages  💬
 
-Within the app, the user should see a `Direct Messages` panel. Within this panel, the user should be able to:
+### For a Channel/Direct Message:
+
+Within the app, the user should see a `Channels` and `Direct Messages` panel. Within this panel, the user should be able to:
 
 ```bash
 CREATE new direct messages to send to other users. 
