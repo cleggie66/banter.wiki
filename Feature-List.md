@@ -55,10 +55,11 @@ DELETE your created channel.
 
 ### For a Workspace:   
 
-The app should immediately prompt the user on the workspaces that they are currently in. A user should be able to:
+The app will have workspaces that house channels and direct messages. A user should be able to
+invite all users to a workspace.
 
 ```bash
-CREATE a workspace that contains its own channels and members. Ability to invite all users to workspace. 
+CREATE a workspace that contains its own channels and members.
 ```
 ```bash
 READ the workspaces that they are currently in.
