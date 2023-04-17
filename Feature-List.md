@@ -33,7 +33,7 @@ DELETE one’s own messages, but not those of others.
 ```
 Slack organizes conversations into dedicated spaces called channels. Channels bring order and clarity to work
 
-# Full Feature: Channels  🗨️ 🗨️
+# Full Feature: Channels  📺
 
 ### For a Channel:
 
@@ -51,20 +51,6 @@ UPDATE a channels information such as a channel name.
 ```bash
 DELETE your created channel.
 ```
-
-# Partial Feature: Channels  📺
-
-### For a Channel:
-
-The app should clearly display channels above a user’s direct messages. A user should be able to:
-
-```bash
-CREATE messages within a channel
-```
-```bash
-READ the contents of a channel
-```
-
 # Partial Feature: Workspaces  💻
 
 ### For a Workspace:   
@@ -78,6 +64,19 @@ CREATE a workspace that contains its own channels and members. Ability to invite
 READ the workspaces that they are currently in.
 ```
 
+
+# Partial Feature: Users 👥
+
+### For a User:
+
+A user should be able to update and delete their account:
+
+```bash
+DELETE a signed in User on the dashboard
+```
+```bash
+DELETE a user
+```
 
 
 
