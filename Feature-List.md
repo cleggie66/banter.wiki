@@ -80,13 +80,3 @@ DELETE a user
 ```
 
 
-
-Future Additions:
--User Status
--User popup card
--Admin permissions
--Message Times
--Message reactions
--User Location -- to then supply correct timezone
-
-
