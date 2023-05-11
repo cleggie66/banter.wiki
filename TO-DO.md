@@ -1,6 +1,7 @@
 - [ ] CSS: Fine-tune modal CSS
 - [ ] CSS: Bug for workspace names created with long strings with no spaces.
 - [ ] CSS: Bug on channel names created with long strings with no spaces. Causes overflow.
+- [ ] CSS: Message form getting cut off and needing scroll to see it
 - [ ] Seeders: Add more workspace seeders
 - [ ] Add: New Workspace Error Validations
 - [ ] Add: User Signup Error Validations
