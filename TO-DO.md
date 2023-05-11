@@ -1,6 +1,6 @@
 - [ ] CSS: Fine-tune modal CSS
-- [ ] CSS: bug for workspace names created with long strings with no spaces.
-- [ ] CSS: bug on channel names created with long strings with no spaces. Causes overflow.
+- [ ] CSS: Bug for workspace names created with long strings with no spaces.
+- [ ] CSS: Bug on channel names created with long strings with no spaces. Causes overflow.
 - [ ] Seeders: Add more workspace seeders
 - [ ] Add: New Workspace Error Validations
 - [ ] Add: User Signup Error Validations
