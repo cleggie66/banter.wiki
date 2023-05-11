@@ -1,1 +1,17 @@
-- [ ] Me
+- [ ] CSS: Fine-tune modal CSS
+- [ ] CSS: bug for workspace names created with long strings with no spaces.
+- [ ] CSS: bug on channel names created with long strings with no spaces. Causes overflow.
+- [ ] Seeders: Add more workspace seeders
+- [ ] Add: New Workspace Error Validations
+- [ ] Add: User Signup Error Validations
+- [ ] Add: User Login Error Validations
+- [ ] Fix: New user to auto-join a workspace
+- [ ] Fix: Auto-scroll when a new message is added
+- [ ] Fix: User can create a new account with a single letter in each field
+- [ ] Fix: The signup form will post with a bad image URL.
+- [ ] Fix: New user email validator needed
+- [ ] Fix: Error messages should be clear and specific without it looking like the backend is bleeding into the frontend.
+* This means that messages like "field_name: this field is required" should look like "Field name is required."
+- [ ] Fix: For security reasons, we usually do not want to tell the user whether the email or the password was the incorrect field when logging in, but instead just have a generic "credentials invalid" type of error message to display if either is invalid.
+- [ ] Fix: Users can create groups with a bad image URL.
+- [ ] Fix: Add an error message for when users exceed the maximum amount of allowed characters for create channel
